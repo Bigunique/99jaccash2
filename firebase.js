@@ -2,15 +2,14 @@
 // Initialize Firebase and export _9jaCash global for all pages
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAN_9d137mx7SkgGyY1nMwD36wC8xgk6oI",
-  authDomain: "jacashmine.firebaseapp.com",
-  projectId: "jacashmine",
-  storageBucket: "jacashmine.firebasestorage.app",
-  messagingSenderId: "375336303263",
-  appId: "1:375336303263:web:5888b4630b7be2998500aa",
-  measurementId: "G-0N8TJ3MPKJ"
+  apiKey: "AIzaSyARKOLJM6B5SnXX9lMINnkE2dmaGENb6KQ",
+  authDomain: "jaacashh2.firebaseapp.com",
+  projectId: "jaacashh2",
+  storageBucket: "jaacashh2.firebasestorage.app",
+  messagingSenderId: "925524795881",
+  appId: "1:925524795881:web:26eb2c64ef3dd7ce106b78",
+  measurementId: "G-2X06B56DFZ"
 };
-
 
 // Initialize Firebase
 if (typeof firebase !== 'undefined') {
